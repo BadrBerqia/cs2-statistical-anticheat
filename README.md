@@ -142,19 +142,6 @@ is_cheater = proba >= threshold
 
 4. **Best features**: MVP per round, total accuracy, games owned, weapon accuracies
 
-## 📝 Citation
-
-If you use this work, please cite:
-
-```
-@misc{cs2anticheat2026,
-  author = {Mouad Berqi},
-  title = {Machine Learning Approaches for Cheat Detection in Counter-Strike 2},
-  year = {2026},
-  publisher = {GitHub},
-  url = {https://github.com/username/cs2-anticheat}
-}
-```
 
 ## ⚠️ Limitations
 
@@ -163,6 +150,3 @@ If you use this work, please cite:
 - ~76% of Steam profiles are private (limited data)
 - Temporal/match-level data would improve detection
 
-## 📄 License
-
-MIT License - See LICENSE file for details.
